@@ -1,0 +1,15 @@
+# Ignorar carpetas de compilación y configuración de NetBeans
+/nbproject/private/
+/build/
+/dist/
+
+# Archivos temporales
+*.class
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# ✅ No ignores el código fuente
+# (No pongas /src/ porque queremos subirlo)
